@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Stackly</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Stackly</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="signup.html" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Careers Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Careers at Stackly</h1>
+            <p class="section-subtitle">Join our team and help shape the future of digital solutions</p>
+        </div>
+    </section>
+
+    <!-- Why Work With Us -->
+    <section class="benefits-section">
+        <div class="container">
+            <h2 class="section-title">Why Work With Us?</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Growth Opportunities</h3>
+                    <p>Continuous learning and career advancement opportunities.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Collaborative Culture</h3>
+                    <p>Work with talented professionals in a supportive environment.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Flexible Work</h3>
+                    <p>Remote work options and flexible hours.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Great Benefits</h3>
+                    <p>Competitive salary, health insurance, and paid time off.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Positions -->
+    <section class="positions-section">
+        <div class="container">
+            <h2 class="section-title">Open Positions</h2>
+            
+            <div class="position-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="marketing">Marketing</button>
+            </div>
+            
+            <div class="positions-list">
+                <div class="position-card" data-category="development">
+                    <h3>Senior Frontend Developer</h3>
+                    <div class="position-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                        <span><i class="fas fa-briefcase"></i> Full-time</span>
+                        <span><i class="far fa-calendar"></i> Posted 2 days ago</span>
+                    </div>
+                    <p>We're looking for an experienced frontend developer to join our team and build amazing web applications.</p>
+                    <a href="#" class="btn btn-outline">View Details</a>
+                </div>
+                
+                <div class="position-card" data-category="design">
+                    <h3>UI/UX Designer</h3>
+                    <div class="position-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> San Francisco</span>
+                        <span><i class="fas fa-briefcase"></i> Full-time</span>
+                        <span><i class="far fa-calendar"></i> Posted 5 days ago</span>
+                    </div>
+                    <p>Join our design team to create beautiful and intuitive user experiences for our clients.</p>
+                    <a href="#" class="btn btn-outline">View Details</a>
+                </div>
+                
+                <div class="position-card" data-category="marketing">
+                    <h3>Digital Marketing Specialist</h3>
+                    <div class="position-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                        <span><i class="fas fa-briefcase"></i> Full-time</span>
+                        <span><i class="far fa-calendar"></i> Posted 1 week ago</span>
+                    </div>
+                    <p>Help our clients grow their online presence with data-driven marketing strategies.</p>
+                    <a href="#" class="btn btn-outline">View Details</a>
+                </div>
+                
+                <div class="position-card" data-category="development">
+                    <h3>Backend Developer</h3>
+                    <div class="position-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                        <span><i class="fas fa-briefcase"></i> Contract</span>
+                        <span><i class="far fa-calendar"></i> Posted 2 weeks ago</span>
+                    </div>
+                    <p>Build scalable backend systems and APIs for our enterprise clients.</p>
+                    <a href="#" class="btn btn-outline">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Process -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">Our Hiring Process</h2>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Application Review</h3>
+                    <p>We review your application and portfolio within 3-5 business days.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Initial Interview</h3>
+                    <p>A 30-minute video call to discuss your experience and career goals.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Technical Assessment</h3>
+                    <p>A practical assessment to evaluate your skills and problem-solving abilities.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Team Interview</h3>
+                    <p>Meet the team and discuss how you can contribute to our projects.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Offer</h3>
+                    <p>If successful, we extend an offer and welcome you to the team!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">Stackly</h3>
+                    <p>Transforming businesses with cutting-edge digital solutions since 2015.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/stackly" class="social-link" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/stackly" class="social-link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/stackly" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://instagram.com/stackly" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="news.html">News</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services/web-development.html">Web Development</a></li>
+                        <li><a href="services/ui-ux-design.html">UI/UX Design</a></li>
+                        <li><a href="services/digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="services/security-solutions.html">Security Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Stackly. All rights reserved.</p>
+                <p>Email: <a href="mailto:info@stackly.com">info@stackly.com</a> | Phone: <span class="phone-number">+15551234567</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Careers page filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const positionCards = document.querySelectorAll('.position-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Filter positions
+                    positionCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
